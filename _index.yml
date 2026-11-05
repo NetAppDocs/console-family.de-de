@@ -64,6 +64,13 @@ product-family:
     tags: all,governance
     summary: Überwachen, beheben und optimieren Sie alle Ihre Ressourcen, einschließlich
       Ihrer Public Clouds und Ihrer privaten Data Centers.
+  - title: AI Data Engine
+    icon: "./media/icon-tiering.png"
+    url: https://docs.netapp.com/us-en/netapp-aide/index.html
+    tags: all,governance
+    summary: Storage Optimierungsmöglichkeiten lassen sich identifizieren, Entscheidungen
+      zum Datenlebenszyklus managen und Maßnahmen für Ihre Daten direkt über NetApp
+      Console ergreifen.
   - title: Digitaler Berater (Active IQ)
     url: "../active-iq/index.html"
     tags: all,health
