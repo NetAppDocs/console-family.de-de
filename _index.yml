@@ -66,7 +66,7 @@ product-family:
       Ihrer Public Clouds und Ihrer privaten Data Centers.
   - title: AI Data Engine
     icon: "./media/icon-tiering.png"
-    url: https://docs.netapp.com/us-en/netapp-aide/index.html
+    url: https://docs.netapp.com/us-en/ai-data-engine/index.html
     tags: all,governance
     summary: Storage Optimierungsmöglichkeiten lassen sich identifizieren, Entscheidungen
       zum Datenlebenszyklus managen und Maßnahmen für Ihre Daten direkt über NetApp
